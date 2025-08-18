@@ -13,6 +13,4 @@ Built by Claude with the following prompt:
 >
 > Keep things simple.  There should not be any production dependencies.  Don't attempt any clever tricks.  Ensure full test coverage.
 
-The first version worked but had a race condition in the tests; 
-
 Full transcript [here](https://claude.ai/share/640acafb-1217-4de9-a40c-78dd875bab43).
